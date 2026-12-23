@@ -1,5 +1,5 @@
 <!doctype html>
 <html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex">
 <title>Intranet FSGGB</title>
-<script>location.replace("/intranet/documentation.html" + location.search + location.hash);</script></head>
+<script>(function(){var a=location.pathname.match(/^\/(ScoutHub|intranet)(?=\/|$)/i),k="bascule-intranet",t=0;if(!a)return;try{t=+sessionStorage.getItem(k)||0}catch(e){}if(Date.now()-t<20000){document.addEventListener("DOMContentLoaded",function(){document.body.textContent="Page introuvable ou intranet en cours de mise à jour : réessayez dans une minute."});return}try{sessionStorage.setItem(k,Date.now())}catch(e){}location.replace("/"+(a[1].toLowerCase()==="intranet"?"ScoutHub":"intranet")+(location.pathname.slice(a[0].length)||"/")+location.search+location.hash)})();</script></head>
 <body><p>L’intranet a changé d’adresse : <a href="/intranet/documentation.html">ouvrir l’intranet</a>.</p></body></html>
